@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "executive-meeting-prep-pilot",
+  "version": "0.1.0",
+  "description": "Prepares standardized executive meeting briefs using offline sample email and calendar data.",
+  "author": {
+    "name": "Project Owner"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Executive Meeting Prep Pilot",
+        "shortDescription": "Executive meeting briefs",
+        "longDescription": "Prepares structured executive meeting briefs from the included offline sample email and calendar data. It is read-only and does not send emails or modify calendar events.",
+        "developerName": "Project Owner",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Prepare a meeting brief using the approved template and included sample data.",
+          "Summarize the key decisions, risks, and action items for a meeting.",
+          "Review a meeting brief for missing information and unsupported assumptions."
+        ]
+      }
+    }
+  }
+}
